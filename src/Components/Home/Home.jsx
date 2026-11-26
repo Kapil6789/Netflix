@@ -2,7 +2,7 @@ import "./Home.css";
 import { useState, useEffect } from "react";
 import axios from "axios"
 import { Link } from "react-router-dom";
-const api_key = "0fbb7189f9a0fe7950a3f36e70615029"
+const api_key = import.meta.env.VITE_TMDB_API_KEY;
 const base_url = "https://api.themoviedb.org/3/movie"
 const upcoming = "upcoming"
 const nowPlayingMovie = "now_playing"
