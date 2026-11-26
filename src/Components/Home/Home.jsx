@@ -32,7 +32,7 @@ const Row = ({ title, arr = [] }) => {
         {
           arr.map((item, index) => {
             return (
-              <Card key={index} image={`${image_base_url}/${item.poster_path}`} />
+              <Card key={index} image={`${image_base_url}${item.poster_path}`} />
             )
           })
         }
@@ -90,7 +90,7 @@ export const Home = () => {
 
   return (
     <section className="home">
-      <div className="banners" style={{backgroundImage: popularPlaying[0] && popularPlaying[0].poster_path? `url(${image_base_url}/${popularPlaying[0].poster_path})`
+      <div className="banners" style={{backgroundImage: popularPlaying[0] && popularPlaying[0].poster_path? `url(${image_base_url}${popularPlaying[0].poster_path})`
             : "none"
         }}
       >
